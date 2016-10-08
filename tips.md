@@ -16,3 +16,7 @@ $rake db:migrate
 
 * HTML5
 * CSS3
+
+* github
+### リモートにあるブランチをローカルに持ってくるコマンド
+git checkout -b new-branch origin/new-branch
