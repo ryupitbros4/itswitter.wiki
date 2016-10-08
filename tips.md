@@ -8,7 +8,7 @@
 $rails g migration ChangeColumnToModel<br>
 
 def change<br>
-change_column :users, :uuid, :string, null: false, default: 0<br>
+change_column :restaurant, :num_people, :integer, null: false, default: 0<br>
 end<br>
 
 migrateする
