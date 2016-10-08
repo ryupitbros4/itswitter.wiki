@@ -11,7 +11,7 @@ def change<br>
 change_column :restaurant, :num_people, :integer, null: false, default: 0<br>
 end<br>
 
-migrateする
+migrateする<br>
 $rake db:migrate
 
 * HTML5
