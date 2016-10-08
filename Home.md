@@ -1,2 +1,2 @@
 Welcome to the itswitter wiki!
-* [tips]()
+* [tips](https://github.com/ryupitbros4/itswitter/wiki/tips)
