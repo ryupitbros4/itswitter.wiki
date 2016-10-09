@@ -1,6 +1,8 @@
 ここに使えそうな情報書き込んで下さい。
 * Ruby on Rails
+    * Ruby on Rails チュートリアル <http://railstutorial.jp/>
 * Ruby
+    * [初心者向け] RubyやRailsでリファクタリングに使えそうなイディオムとか便利メソッドとか <http://qiita.com/jnchito/items/dedb3b889ab226933ccf>
 * DataBase
 
 ### 既存カラムを変更する
