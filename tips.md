@@ -4,19 +4,22 @@
 * DataBase
 
 ### 既存カラムを変更する
-コマンドでマイグレーションファイルを作成する<br>
-$rails g migration ChangeColumnToModel<br>
+コマンドでマイグレーションファイルを作成する
+```ruby
+$rails g migration ChangeColumnToModel
 
-def change<br>
-change_column :restaurant, :num_people, :integer, null: false, default: 0<br>
-end<br>
+def change
+  change_column :restaurant, :num_people, :integer, null: false, default: 0
+end
+```
 
-migrateする<br>
+migrateする
+```shell
 $rake db:migrate
-
+```
 * HTML5
 * CSS3
 
 * github
 ### リモートにあるブランチをローカルに持ってくるコマンド
-git checkout -b new-branch origin/new-branch
+`git checkout -b new-branch origin/new-branch`
