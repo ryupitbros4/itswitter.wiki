@@ -5,7 +5,7 @@
     * [初心者向け] RubyやRailsでリファクタリングに使えそうなイディオムとか便利メソッドとか <http://qiita.com/jnchito/items/dedb3b889ab226933ccf>
 * DataBase
 
-database.ymlをdatabase.yml.exampleに変更したのでpullした後にdatabase.yml.exampleをdatabase.ymlにrenameしてください。
+    * database.ymlをdatabase.yml.exampleに変更したのでpullした後にdatabase.yml.exampleをdatabase.ymlにrenameしてください。理由は <https://github.com/ryupitbros4/itswitter/issues/30> を参照してください。
 
 ### 既存カラムを変更する
 コマンドでマイグレーションファイルを作成する
