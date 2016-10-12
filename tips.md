@@ -52,4 +52,4 @@ Run this command from inside an app folder or specify which app to use with --ap
 
 * ソフトウェアテスト
     * ソフトウェアテスト入門(1) <http://openlab.dino.co.jp/wp-content/uploads/2008/02/software-test-1.pdf>
-    * Railsでのテスト実行方法 `cd ${RAILS_ROOT} && rake test`
+    * Railsでのテスト実行方法 `$ cd ${RAILS_ROOT} && rake test`
