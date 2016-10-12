@@ -49,3 +49,6 @@ Run this command from inside an app folder or specify which app to use with --ap
 下記のように app オプションでアプリケーション名を指定すると正常に動きます。
 
 `heroku run rake db:migrate --app 作成したアプリ名`
+
+* ソフトウェアテスト
+    * ソフトウェアテスト入門(1) <http://openlab.dino.co.jp/wp-content/uploads/2008/02/software-test-1.pdf>
