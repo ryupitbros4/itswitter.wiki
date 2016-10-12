@@ -28,6 +28,10 @@ $rake db:migrate
 ### リモートにあるブランチをローカルに持ってくるコマンド
 `git checkout -b new-branch origin/new-branch`
 
+### 自分のブランチを強制的にリモートブランチに一致させる
+`git fetch origin`
+`git reset --hard origin/master`
+
 * heroku
 
 ### `heroku run rake db:migrate` 等のコマンドで
