@@ -30,6 +30,7 @@ $rake db:migrate
 
 ### 自分のブランチを強制的にリモートブランチに一致させる
 `git fetch origin`
+
 `git reset --hard origin/master`
 
 * heroku
