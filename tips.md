@@ -1,12 +1,29 @@
 ここに使えそうな情報書き込んで下さい。
-* Ruby on Rails
-    * Ruby on Rails チュートリアル <http://railstutorial.jp/>
-    * Rails テスティングガイド <http://railsguides.jp/testing.html>
-* Ruby
-    * [初心者向け] RubyやRailsでリファクタリングに使えそうなイディオムとか便利メソッドとか <http://qiita.com/jnchito/items/dedb3b889ab226933ccf>
-* DataBase
 
-    * database.ymlをdatabase.yml.exampleに変更したのでpullした後にdatabase.yml.exampleをdatabase.ymlにcopyしてください。理由は <https://github.com/ryupitbros4/itswitter/issues/30> を参照してください。
+
+## Ruby on Rails
+### Ruby on Rails チュートリアル
+<http://railstutorial.jp/>
+### Rails テスティングガイド
+<http://railsguides.jp/testing.html>
+### assetsのprecompileについて
+cssを使うために`stylesheet_link_tag`を使うと思いますが、そのまま使うとAssetsNotPrecompileになると思います。
+そのため、/config/initializersで
+
+`Rails.application.config.assets.precompile += %w( ファイル名.拡張子 )`
+のように記述する必要があります。
+また、assets precompileしたものは/public/assetsに生成されますが、これのせいでエラーが出るときがあります。
+そのときは中身を消して、
+`rake assets:precompile`
+してください。
+
+## Ruby
+### [初心者向け] RubyやRailsでリファクタリングに使えそうなイディオムとか便利メソッドとか
+<http://qiita.com/jnchito/items/dedb3b889ab226933ccf>
+
+## DataBase
+### database.ymlの扱いについて
+database.ymlをdatabase.yml.exampleに変更したのでpullした後にdatabase.yml.exampleをdatabase.ymlにcopyしてください。理由は <https://github.com/ryupitbros4/itswitter/issues/30> を参照してください。
 
 ### 既存カラムを変更する
 コマンドでマイグレーションファイルを作成する
@@ -22,10 +39,9 @@ migrateする
 ```shell
 $rake db:migrate
 ```
-* HTML5
-* CSS3
-
-* github
+## HTML5
+## CSS3
+## github
 ### リモートにあるブランチをローカルに持ってくるコマンド
 `git checkout -b new-branch origin/new-branch`
 
@@ -34,7 +50,7 @@ $rake db:migrate
 
 `git reset --hard origin/master`
 
-* heroku
+## heroku
 
 ### `heroku run rake db:migrate` 等のコマンドで
 ```
@@ -50,18 +66,8 @@ Run this command from inside an app folder or specify which app to use with --ap
 
 `heroku run rake db:migrate --app 作成したアプリ名`
 
-* ソフトウェアテスト
-    * ソフトウェアテスト入門(1) <http://openlab.dino.co.jp/wp-content/uploads/2008/02/software-test-1.pdf>
-    * itswitterのテスト実行方法 `$ cd ${RAILS_ROOT} && rake test`
-
-
-### assetsのprecompileについて
-cssを使うために`stylesheet_link_tag`を使うと思いますが、そのまま使うとAssetsNotPrecompileになると思います。
-そのため、/config/initializersで
-
-`Rails.application.config.assets.precompile += %w( ファイル名.拡張子 )`
-のように記述する必要があります。
-また、assets precompileしたものは/public/assetsに生成されますが、これのせいでエラーが出るときがあります。
-そのときは中身を消して、
-`rake assets:precompile`
-してください。
+## ソフトウェアテスト
+### ソフトウェアテスト入門(1)
+<http://openlab.dino.co.jp/wp-content/uploads/2008/02/software-test-1.pdf>
+### itswitterのテスト実行方法
+`$ cd ${RAILS_ROOT} && rake test`
