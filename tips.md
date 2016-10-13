@@ -61,3 +61,7 @@ cssを使うために`stylesheet_link_tag`を使うと思いますが、その�
 
 `Rails.application.config.assets.precompile += %w( ファイル名.拡張子 )`
 のように記述する必要があります。
+また、assets precompileしたものは/public/assetsに生成されますが、これのせいでエラーが出るときがあります。
+そのときは中身を消して、
+`rake assets:precompile`
+してください。
