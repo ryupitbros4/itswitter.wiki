@@ -50,6 +50,9 @@ $rake db:migrate
 
 `git reset --hard origin/master`
 
+### mergeを取り消す
+<http://hacknote.jp/archives/12865/>
+
 ## heroku
 
 ### `heroku run rake db:migrate` 等のコマンドで
