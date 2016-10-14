@@ -53,6 +53,11 @@ $rake db:migrate
 ### mergeを取り消す
 <http://hacknote.jp/archives/12865/>
 
+### 変更した部分の内、いくつかをステージングする
+`$ git add -p .`
+
+例えば、機能の実装とインデントの変更を一緒にやってしまって、それらを別個にコミットしたい、という時に便利。
+
 ## heroku
 
 ### `heroku run rake db:migrate` 等のコマンドで
