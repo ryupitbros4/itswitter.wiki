@@ -17,6 +17,9 @@ cssを使うために`stylesheet_link_tag`を使うと思いますが、その�
 `rake assets:precompile`
 してください。
 
+### 「ActionView::Template::Error (Undefined variable: "$alert-padding".)」というエラーへの対処
+<https://github.com/twbs/bootstrap-sass/issues/863#issuecomment-128670686>
+
 ## Ruby
 ### [初心者向け] RubyやRailsでリファクタリングに使えそうなイディオムとか便利メソッドとか
 <http://qiita.com/jnchito/items/dedb3b889ab226933ccf>
