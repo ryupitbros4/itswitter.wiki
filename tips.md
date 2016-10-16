@@ -18,7 +18,7 @@ cssを使うために`stylesheet_link_tag`を使うと思いますが、その�
 してください。
 
 ### 「ActionView::Template::Error (Undefined variable: "$alert-padding".)」というエラーへの対処
-<https://github.com/twbs/bootstrap-sass/issues/863#issuecomment-128670686>
+<https://github.com/twbs/bootstrap-sass/issues/863#issuecomment-128670686> の変更を加えた後、`$ bundle exec rake assets:precompile RAILS_ENV=production `→`$ git add .`→`$ git commit -m 'naoshita'`→`$ git push ${dokoka} master`
 
 ## Ruby
 ### [初心者向け] RubyやRailsでリファクタリングに使えそうなイディオムとか便利メソッドとか
