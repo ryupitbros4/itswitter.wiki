@@ -20,6 +20,9 @@ cssを使うために`stylesheet_link_tag`を使うと思いますが、その�
 ### 「ActionView::Template::Error (Undefined variable: "$alert-padding".)」というエラーへの対処
 <https://github.com/twbs/bootstrap-sass/issues/863#issuecomment-128670686> の変更を加えた後、`$ bundle exec rake assets:precompile RAILS_ENV=production `→`$ git add .`→`$ git commit -m 'naoshita'`→`$ git push ${dokoka} master`
 
+### 期待しているものと異なるコントローラのメソッドが呼ばれる
+`$ rake routes`や<http://railsguides.jp/routing.html>でなんとかなると思います。
+
 ## Ruby
 ### [初心者向け] RubyやRailsでリファクタリングに使えそうなイディオムとか便利メソッドとか
 <http://qiita.com/jnchito/items/dedb3b889ab226933ccf>
