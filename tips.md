@@ -2,6 +2,8 @@
 
 
 ## Ruby on Rails
+### Ruby on Rails 4アプリケーションプログラミング
+<http://gihyo.jp/book/2014/978-4-7741-6410-6>
 ### Ruby on Rails チュートリアル
 <http://railstutorial.jp/>
 ### Rails テスティングガイド
