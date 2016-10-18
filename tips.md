@@ -53,6 +53,11 @@ migrateする
 ```shell
 $rake db:migrate
 ```
+### 「リレーショナルデータベース入門［新訂版]」
+真面目にリレーショナル・データベースを学び始めたい人にお薦め。
+<http://www.saiensu.co.jp/?page=book_details&ISBN=ISBN4-7819-1024-6>
+
+
 ## HTML5
 ## CSS3
 ## github
