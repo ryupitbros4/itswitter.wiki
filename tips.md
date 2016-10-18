@@ -3,6 +3,7 @@
 
 ## Ruby on Rails
 ### redmine/redmine: Mirror of redmine code source - Official SVN repository is at https://svn.redmine.org/redmine - contact: @jbbarth or jeanbaptiste.barth (at) gmail (dot) com
+Ruby on Railsを利用した実用的で有名なアプリケーション
 <https://github.com/redmine/redmine>
 ### Ruby on Rails 4アプリケーションプログラミング
 <http://gihyo.jp/book/2014/978-4-7741-6410-6>
