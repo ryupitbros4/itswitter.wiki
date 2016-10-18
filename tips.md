@@ -105,6 +105,6 @@ Run this command from inside an app folder or specify which app to use with --ap
 
 ## セキュリティ
 ### 体系的に学ぶ 安全なWebアプリケーションの作り方
-めちゃくちゃおすすめ。琉大図書館に蔵書あり。<http://www.sbcr.jp/products/4797361193.html> <http://opac.lib.u-ryukyu.ac.jp/cgi-bin/opc/opaclinki.cgi?ncid=BB05315804>
+<http://www.sbcr.jp/products/4797361193.html> めちゃくちゃおすすめ。琉大図書館に蔵書あり。 <http://opac.lib.u-ryukyu.ac.jp/cgi-bin/opc/opaclinki.cgi?ncid=BB05315804>
 ### 暗号技術入門 第3版 秘密の国のアリス
-おもしろいです。おすすめ。琉大図書館に蔵書あり。<http://www.hyuki.com/cr/> <http://opac.lib.u-ryukyu.ac.jp/cgi-bin/opc/opaclinki.cgi?ncid=BB19347547>
+<http://www.hyuki.com/cr/> おもしろいです。おすすめ。琉大図書館に蔵書あり。 <http://opac.lib.u-ryukyu.ac.jp/cgi-bin/opc/opaclinki.cgi?ncid=BB19347547>
