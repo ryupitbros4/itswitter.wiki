@@ -63,6 +63,13 @@ $rake db:migrate
 ## github
 ### リモートにあるブランチをローカルに持ってくるコマンド
 `git checkout -b new-branch origin/new-branch`
+以下のエラーが出た場合
+```
+fatal: Cannot update paths and switch to branch 'new-branch' at the same time.
+Did you intend to checkout 'origin/new-branch' which can not be resolved as commit?
+```
+以下のコマンドで解決する
+`git fetch --prune`
 
 ### 自分のブランチを強制的にリモートブランチに一致させる
 `git fetch origin`
