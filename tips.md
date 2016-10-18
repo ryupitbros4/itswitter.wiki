@@ -84,6 +84,10 @@ Run this command from inside an app folder or specify which app to use with --ap
 `heroku run rake db:migrate --app 作成したアプリ名`
 
 ## ソフトウェアテスト
+### ソフトウェアテスト入門　押さえておきたい<<要点・重点>>
+おすすめ。
+<http://gihyo.jp/book/2008/978-4-7741-3454-3>
+
 ### ソフトウェアテスト入門(1)
 <http://openlab.dino.co.jp/wp-content/uploads/2008/02/software-test-1.pdf>
 ### itswitterのテスト実行方法
