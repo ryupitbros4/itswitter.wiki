@@ -2,6 +2,9 @@
 ### itswitterのテスト実行方法
 `$ cd ${RAILS_ROOT} && rake test`
 
+### Capybara
+<https://github.com/jnicklas/capybara#the-dsl>
+
 ## Reference
 * ソフトウェアテスト入門　押さえておきたい<<要点・重点>> <http://gihyo.jp/book/2008/978-4-7741-3454-3> 
 
