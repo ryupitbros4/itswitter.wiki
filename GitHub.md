@@ -13,6 +13,8 @@ Did you intend to checkout 'origin/new-branch' which can not be resolved as comm
 
 `git fetch --prune`
 
+追記：`git fetch origin pull/番号/head:ブランチ名` でも可能。番号はPR番号を書く。
+
 ### 自分のブランチを強制的にリモートブランチに一致させる
 `git fetch origin`
 
