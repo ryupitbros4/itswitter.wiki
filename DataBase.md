@@ -1,1 +1,25 @@
 ## Tips
+
+### database.ymlの扱いについて
+database.ymlをdatabase.yml.exampleに変更したのでpullした後にdatabase.yml.exampleをdatabase.ymlにcopyしてください。理由は <https://github.com/ryupitbros4/itswitter/issues/30> を参照してください。
+
+### 既存カラムを変更する
+コマンドでマイグレーションファイルを作成する
+```ruby
+$rails g migration ChangeColumnToModel  (Modelを変更するModel名に変更する)
+
+def change
+  change_column :restaurants, :num_people, :integer, null: false, default: 0
+end
+```
+
+migrateする
+```shell
+$rake db:migrate
+```
+
+## Reference
+
+* 「リレーショナルデータベース入門［新訂版]」 <http://www.saiensu.co.jp/?page=book_details&ISBN=ISBN4-7819-1024-6>
+
+真面目にリレーショナル・データベースを学び始めたい人にお薦め。
