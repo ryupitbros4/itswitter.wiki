@@ -4,7 +4,7 @@
 ### [Ruby](https://github.com/ryupitbros4/itswitter/wiki/Ruby)
 ### [DataBase](https://github.com/ryupitbros4/itswitter/wiki/DataBase)
 ### [HTML5](https://github.com/ryupitbros4/itswitter/wiki/HTML5)
-### [CSS3](https://github.com/ryupitbros4/itswitter/wiki/CSS5)
+### [CSS3](https://github.com/ryupitbros4/itswitter/wiki/CSS3)
 ### [github](https://github.com/ryupitbros4/itswitter/wiki/github)
 ### [heroku](https://github.com/ryupitbros4/itswitter/wiki/heroku)
 ### [ソフトウェアテスト](https://github.com/ryupitbros4/itswitter/wiki/Softwere-Test)
