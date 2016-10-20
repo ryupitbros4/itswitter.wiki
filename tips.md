@@ -42,10 +42,10 @@ database.ymlをdatabase.yml.exampleに変更したのでpullした後にdatabase
 ### 既存カラムを変更する
 コマンドでマイグレーションファイルを作成する
 ```ruby
-$rails g migration ChangeColumnToModel
+$rails g migration ChangeColumnToModel  (Modelを変更するModel名に変更する)
 
 def change
-  change_column :restaurant, :num_people, :integer, null: false, default: 0
+  change_column :restaurants, :num_people, :integer, null: false, default: 0
 end
 ```
 
