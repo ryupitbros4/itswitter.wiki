@@ -1,5 +1,9 @@
 # Suitell Wiki
+## Wikiの書き方
 
+基本はMarkdown形式です。参考をあげときます。
+* <http://qiita.com/Qiita/items/c686397e4a0f4f11683d>
+* <http://kojika17.com/2013/01/starting-markdown.html>
 
 ## Tips
 使えそうな情報書き込んで下さい。
