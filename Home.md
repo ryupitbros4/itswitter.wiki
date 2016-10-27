@@ -16,4 +16,4 @@
 ### [heroku](https://github.com/ryupitbros4/itswitter/wiki/heroku)
 ### [ソフトウェアテスト](https://github.com/ryupitbros4/itswitter/wiki/Softwere-Test)
 ### [セキュリティ](https://github.com/ryupitbros4/itswitter/wiki/Security)
-### [ゲーム要素]
+### [ゲーム要素](https://github.com/ryupitbros4/itswitter/wiki/Game)
