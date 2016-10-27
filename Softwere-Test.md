@@ -11,3 +11,9 @@
 おすすめ。
 
 * ソフトウェアテスト入門(1) <http://openlab.dino.co.jp/wp-content/uploads/2008/02/software-test-1.pdf>
+
+* Web制作におけるデバッグ・テストについて <https://liginc.co.jp/web/useful/160408>
+
+* railsでテストコードを少なくする技術 -TDD on railsの間合い- <http://qiita.com/koheiSG/items/cbe9d836f791f0bf31f3>
+
+* railsテスティングガイド <http://railsguides.jp/testing.html>
