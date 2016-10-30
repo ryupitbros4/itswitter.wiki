@@ -1,6 +1,6 @@
 ## Tips 
 ### itswitterのテスト実行方法
-`$ cd ${RAILS_ROOT} && rake test`
+`$ cd ${RAILS_ROOT} && bundle exec rake test`
 
 ### Capybara
 <https://github.com/jnicklas/capybara#the-dsl>
