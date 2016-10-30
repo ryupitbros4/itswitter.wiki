@@ -29,3 +29,4 @@ Did you intend to checkout 'origin/new-branch' which can not be resolved as comm
 例えば、機能の実装とインデントの変更を一緒にやってしまって、それらを別個にコミットしたい、という時に便利。
 
 ## Reference
+- Git - Book <https://git-scm.com/book/ja/v2> 実際スゴイ。
