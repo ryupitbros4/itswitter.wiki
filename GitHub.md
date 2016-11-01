@@ -30,3 +30,4 @@ Did you intend to checkout 'origin/new-branch' which can not be resolved as comm
 
 ## Reference
 - Git - Book <https://git-scm.com/book/ja/v2> 実際スゴイ。
+- 複数の作業環境から変更が同一ブランチにpushされるGitリポジトリについて、リモートにある内容を確実に手元に反映する <http://www.clear-code.com/blog/2016/9/2.html>
