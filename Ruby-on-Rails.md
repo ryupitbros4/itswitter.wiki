@@ -1,4 +1,19 @@
 ## Tips
+### TwitterのOmniAuthについて
+今回のwebアプリでは[ここ](http://qiita.com/Hassan/items/176bc2c6fd75a3e00111)を参考にしています。
+
+これによると、TwitterのOmniAuthでは認証のためAPIのkeyが必要です。
+* ローカルで動かすには
+
+[Twitter Application management](https://apps.twitter.com/)からAPI keyを得る必要があります。
+
+また、API keyを環境変数にexportする必要があります。それは[ychubachi先生のコラボレイティブ開発特論](https://github.com/ychubachi/collaborative_development/blob/master/slides/collaborative_development.org#%E7%92%B0%E5%A2%83%E5%A4%89%E6%95%B0%E3%81%AE%E8%A8%AD%E5%AE%9A)でやったと思います。
+
+* herokuで動かすには
+
+[ychubachi先生のコラボレイティブ開発特論のこれ](https://github.com/ychubachi/collaborative_development/blob/master/slides/collaborative_development.org#heroku%E3%81%A7%E5%8B%95%E4%BD%9C%E3%81%95%E3%81%9B%E3%82%8B)を誰かがやるだけです。
+
+
 ### assetsのprecompileについて
 cssを使うために`stylesheet_link_tag`を使うと思いますが、そのまま使うとAssetsNotPrecompileになると思います。そのため、/config/initializersで
 
