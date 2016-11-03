@@ -1,4 +1,7 @@
 ## Tips 
+### Omniauthを使いつつテストを書くときのtips
+<https://github.com/omniauth/omniauth/wiki/Integration-Testing>
+
 ### itswitterのテスト実行方法
 `$ cd ${RAILS_ROOT} && bundle exec rake test`
 
