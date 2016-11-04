@@ -19,6 +19,7 @@ $rake db:migrate
 ```
 
 ## Reference
+* 達人に学ぶDB設計 徹底指南書 ～初級者で終わりたくないあなたへ <http://www.shoeisha.co.jp/book/detail/9784798124704> 
 
 * 「リレーショナルデータベース入門［新訂版]」 <http://www.saiensu.co.jp/?page=book_details&ISBN=ISBN4-7819-1024-6>
 真面目にリレーショナル・データベースを学び始めたい人にお薦め。
