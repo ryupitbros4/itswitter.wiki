@@ -1,17 +1,21 @@
 ## Tips
 
 ### associationメソッドについて
-association設定したモデルでインスタンスを作ると、そのインスタンスは特殊なメソッドを得ることができます（詳しくは[この](http://ruby.studio-kingdom.com/rails/guides/association_basics#2)ページ）。
+association設定したモデルでインスタンスを作ると、そのインスタンスは特殊なメソッドを得ることができます。詳しくは[この](http://ruby.studio-kingdom.com/rails/guides/association_basics#2)ページを見てください。
+
+まず、'ぼのぼのあきお'が投稿したコメントの一覧を取得します。
 
 `user = User.where(name: 'ぼのぼのあきお')`
 
 `@user_comments = user.comments`
 
-'ぼのぼのあきお'が投稿したコメントの一覧を取得。（users.idから見て、commentsテーブルのレコードはhas_many関係なので、インスタンスの後ろのメソッドは複数形[.comments]）
+（users.idから見て、commentsテーブルのレコードはhas_many関係なので、インスタンスの後ろのメソッドは複数形[.comments]）
+
+'ぼのぼのあきお'が'いいね'したコメントの一覧を取得。
 
 `@pressed_user_comments = user.pressed_users.comment`
 
-'ぼのぼのあきお'が'いいね'したコメントの一覧を取得。（pressed_users.comment_idから見て、commentテーブルのレコードはbelongs_to関係なので、インスタンスの後ろのメソッドは単数形[.comment]）
+（pressed_users.comment_idから見て、commentテーブルのレコードはbelongs_to関係なので、インスタンスの後ろのメソッドは単数形[.comment]）
 
 ### database.ymlの扱いについて
 database.ymlをdatabase.yml.exampleに変更したのでpullした後にdatabase.yml.exampleをdatabase.ymlにcopyしてください。理由は <https://github.com/ryupitbros4/itswitter/issues/30> を参照してください。
