@@ -1,6 +1,6 @@
 ## Tips
 ### [クラスインスタンス変数](http://qiita.com/mogulla3/items/cd4d6e188c34c6819709)
-例えば、SessionsControllerクラスで、ログインしたユーザのusersテーブルのレコードを参照して、他のクラスで自由に使いたい。今後必要になると思う。
+例えば、SessionsControllerクラスで、ログインしたユーザのusersテーブルのレコードを参照して、他のクラスで自由に使いたい。そんな時は、この変数を使えば良いと思う。
 
 ### associationメソッドについて
 association設定したモデルでインスタンスを作ると、そのインスタンスは特殊なメソッドを得ることができます。詳しくは[この](http://ruby.studio-kingdom.com/rails/guides/association_basics#2)ページを見てください。
