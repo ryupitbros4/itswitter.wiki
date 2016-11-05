@@ -18,6 +18,15 @@ migrateする
 $rake db:migrate
 ```
 
+### 作業ブランチでデータベースの型に大きな変更点があった場合に、masterブランチでサーバーを起動すると問題が出てしまう
+作業ブランチで一度migrateしてしまうと、masterブランチの方にもデータベース関連の影響が出てしまう。ここで記述する解決方法はデータベースのテーブルを一度全て消してmasterでmigrateする解決方法なので、一概に良い方法とは言えない。他に良い解決方法があるならばこの項目を消して書いて欲しい。
+```
+psql itswitter_development #データベースにアクセス
+drop schema public cascade; #テーブルを削除
+create schema public; #作成
+```
+後はmasterでrake db:migrateすればok
+
 ## Reference
 * SQLアンチパターン <https://www.oreilly.co.jp/books/9784873115894/> 付録Aに正規化のルールが短くまとまっています。
 
