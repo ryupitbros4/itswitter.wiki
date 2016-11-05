@@ -34,3 +34,11 @@ create schema public; #作成
 
 * 「リレーショナルデータベース入門［新訂版]」 <http://www.saiensu.co.jp/?page=book_details&ISBN=ISBN4-7819-1024-6>
 真面目にリレーショナル・データベースを学び始めたい人にお薦め。
+
+* <http://ruby.studio-kingdom.com/rails/guides/association_basics#2>
+association設定したモデルでインスタンスを作ると、そのインスタンスは、特殊なメソッドを得ることができます（詳しくは上記のページ）。
+例. 
+user = User.where(name: 'ぼのぼのあきお')
+@user_comments = user.comments ← 'ぼのぼのあきお'が投稿したコメントの一覧を取得。（users.idから見て、commentsテーブルのレコードはhas_many関係なので、インスタンスの後ろのメソッドは複数形[.comments]）
+@pressed_user_comments = user.pressed_users.comment ← 'ぼのぼのあきお'が'いいね'したコメントの一覧を取得。
+（pressed_users.comment_idから見て、commentテーブルのレコードはbelongs_to関係なので、インスタンスの後ろのメソッドは単数形[.comment]）
