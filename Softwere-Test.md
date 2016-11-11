@@ -9,6 +9,8 @@
 <https://github.com/jnicklas/capybara#the-dsl>
 
 ## Reference
+* 不具合にテストを書いて立ち向かう <http://t-wada.hatenablog.jp/entry/debugging-tests> 同じバグを二度と出さないためにもテスト書くのおすすめ。
+
 * ソフトウェアテスト入門　押さえておきたい<<要点・重点>> <http://gihyo.jp/book/2008/978-4-7741-3454-3> 
 おすすめ。
 
