@@ -2,8 +2,9 @@
 ### Omniauthを使いつつテストを書くときのtips
 <https://github.com/omniauth/omniauth/wiki/Integration-Testing>
 
-### itswitterのテスト実行方法
-`$ cd ${RAILS_ROOT} && bundle exec rake test`
+### 授業で配布された仮想マシンでの、Suitellのテスト実行方法
+1. (初回のみ) `sudo apt-get install phantomjs`
+2. `$ cd ${RAILS_ROOT} && bundle exec rake test`
 
 ### Capybara
 <https://github.com/jnicklas/capybara#the-dsl>
