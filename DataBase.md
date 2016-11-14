@@ -15,7 +15,7 @@ association設定したモデルでインスタンスを作ると、そのイン
 
 'ぼのぼのあきお'が'いいね'したコメントの一覧を取得。
 
-`@pressed_user_comments = user.pressed_users.comments`
+`@pressed_user_comments = user.pressed_users.comment`
 
 （pressed_users.comment_idから見て、commentテーブルのレコードはbelongs_to関係なので、インスタンスの後ろのメソッドは単数形[.comment]）
 
