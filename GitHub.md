@@ -1,3 +1,6 @@
+## Topics
+* [コードレビューの観点](https://github.com/ryupitbros4/itswitter/wiki/%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%AE%E8%A6%B3%E7%82%B9)
+
 ## Tips
 
 ### リモートにあるブランチをローカルに持ってくるコマンド
