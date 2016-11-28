@@ -3,6 +3,14 @@
 
 ## Tips
 
+### gitのタグ付け方法
+```
+$git tag -a タグ名(v1.0など) -m 'タグのコメント'
+$git push origin タグ名
+タグの一覧確認
+$git tag
+```
+
 ### リモートにあるブランチをローカルに持ってくるコマンド
 `git checkout -b new-branch origin/new-branch`
 
