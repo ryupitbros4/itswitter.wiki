@@ -44,6 +44,17 @@ cssを使うために`stylesheet_link_tag`を使うと思いますが、その�
 ### ちょっと待った! Railsでgitリポジトリから除外すべきでないファイル:Gemfile.lockとdb/schema.rb
 <https://techracho.bpsinc.jp/hachi8833/2014_02_07/15390>
 
+### faviconの変更
+```
+config/favicon.json
+"master_picture": "/app/assets/images/Suitell-1-1.png"
+```
+画像のパスを変更して
+```
+$rails generate favicon
+```
+これでオッケーかな
+
 ## Reference
 * redmine/redmine: Mirror of redmine code source - Official SVN repository is at https://svn.redmine.org/redmine - contact: @jbbarth or jeanbaptiste.barth (at) gmail (dot) com <https://github.com/redmine/redmine>
 
