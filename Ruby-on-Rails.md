@@ -52,6 +52,7 @@ config/favicon.json
 画像のパスを変更して
 ```
 $rails generate favicon
+$rake assets:precompile
 ```
 これでオッケーかな
 
