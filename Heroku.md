@@ -16,3 +16,8 @@ Run this command from inside an app folder or specify which app to use with --ap
 
 ## Reference
 - Heroku Dev Center <https://devcenter.heroku.com/>
+
+herokuのDBにアクセス
+```
+$heroku pg:psql --app suitell
+```
