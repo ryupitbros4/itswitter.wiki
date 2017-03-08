@@ -13,11 +13,10 @@ Run this command from inside an app folder or specify which app to use with --ap
 
 `heroku run rake db:migrate --app 作成したアプリ名`
 
-
-## Reference
-- Heroku Dev Center <https://devcenter.heroku.com/>
-
-herokuのDBにアクセス
+###herokuのDBにアクセス
 ```
 $heroku pg:psql --app suitell
 ```
+
+## Reference
+- Heroku Dev Center <https://devcenter.heroku.com/>
